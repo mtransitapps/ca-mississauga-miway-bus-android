@@ -7,6 +7,6 @@
     <string name="next_gtfs_rts_area_max_lat">43.735645</string>
     <string name="next_gtfs_rts_area_min_lng">-79.791692</string>
     <string name="next_gtfs_rts_area_max_lng">-79.523591</string>
-    <integer name="next_gtfs_rts_first_departure_in_sec">1797836400</integer><!-- 2026/12/21 02:00:00 EST -->
-    <integer name="next_gtfs_rts_last_departure_in_sec">1799047920</integer><!-- 2027/01/04 02:32:00 EST -->
+    <integer name="next_gtfs_rts_first_departure_in_sec">1799046000</integer><!-- 2027/01/04 02:00:00 EST -->
+    <integer name="next_gtfs_rts_last_departure_in_sec">1803281520</integer><!-- 2027/02/22 02:32:00 EST -->
 </resources>
